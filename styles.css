@@ -1,0 +1,60 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000000;
+  color: #fff4f6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#scene.is-dragging {
+  cursor: grabbing;
+}
+
+.dedication {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: max(4.2vh, 28px);
+  margin: 0;
+  padding: 0 20px;
+  text-align: center;
+  font-family: "Great Vibes", "Apple Chancery", "Snell Roundhand", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.15rem, 5.2vw, 4.1rem);
+  line-height: 1.15;
+  letter-spacing: 0.015em;
+  color: #fff3f5;
+  text-shadow:
+    0 0 18px rgba(255, 42, 75, 0.45),
+    0 0 42px rgba(190, 14, 42, 0.25);
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  z-index: 2;
+}
+
+@media (max-width: 520px) {
+  .dedication {
+    bottom: max(5.5vh, 30px);
+    font-size: clamp(1.95rem, 8.6vw, 2.75rem);
+  }
+}
